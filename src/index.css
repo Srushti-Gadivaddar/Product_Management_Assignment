@@ -1,0 +1,33 @@
+body {
+  background-color: #f5f7f9;
+}
+
+.app-title {
+  color: #08203e;
+  font-weight: 700;
+}
+
+.form-card {
+  border: 2px solid #00563b;
+  border-radius: 12px;
+}
+
+.btn-primary-custom {
+  background-color: #49796b;
+  border: none;
+}
+
+.btn-primary-custom:hover {
+  background-color: #00563b;
+}
+
+.text-error {
+  color: red;
+  font-size: 0.85rem;
+}
+
+
+.page-item.active .page-link {
+  background-color: #557c93;
+  border-color: #557c93;
+}
